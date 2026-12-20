@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>RepairOrReplace · Smart appliance management</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/lucide.min.js" defer></script>
+    <script src="/chart.umd.min.js" defer></script>
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <div id="landing">
+      <header>
+        <div class="wrap flex">
+          <a class="brand" href="#home"
+            ><span class="mark"><i data-lucide="house"></i><i data-lucide="wrench"></i></span
+            >Repair<span>Or</span>Replace</a
+          >
+          <nav class="flex">
+            <a href="#home">Home</a><a href="#about">About</a><a href="#features">Features</a
+            ><a href="#how">How It Works</a><a href="#contact">Contact</a
+            ><a class="mobile" href="#register">Create Account</a>
+          </nav>
+          <div class="flex">
+            <a href="#login" class="login">Login</a><a class="btn" href="#register">Create Account</a
+            ><button class="icon mobile" data-do="menu" aria-label="Menu">
+              <i data-lucide="menu"></i>
+            </button>
+          </div>
+        </div>
+      </header>
+      <main id="home">
+        <div class="hero">
+          <div class="wrap split">
+            <div class="intro">
+              <span class="eyebrow"><i data-lucide="sparkles"></i> Smart Appliance Management</span>
+              <h1>Repair Smart.<br />Replace Wisely.<br /><em>Save More.</em></h1>
+              <p>
+                Track your appliances, manage repair costs, and know when it’s smarter to repair or
+                replace. All in one place.
+              </p>
+              <div class="actions">
+                <a class="btn" href="#register">Get Started <i data-lucide="arrow-right"></i></a
+                ><a class="btn secondary" href="#how"><i data-lucide="circle-play"></i> How It Works</a>
+              </div>
+            </div>
+            <div class="art" aria-label="Illustration with example appliance health and savings">
+              <img
+                src="appliances.svg"
+                alt="Refrigerator, microwave and front-loading washing machine"
+              />
+              <div class="float health">
+                <span class="tile"><i data-lucide="heart-pulse"></i></span>
+                <div>
+                  Appliance Health<strong>92<span>/100</span></strong>
+                  <div class="meter"><b></b></div>
+                </div>
+              </div>
+              <div class="float savings">
+                <span class="tile"><i data-lucide="trending-up"></i></span>
+                <div>Potential Savings<strong>₹2,500</strong></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <section class="wrap center" id="features">
+          <small>FEATURES</small>
+          <h2>Everything your appliances need</h2>
+          <div class="features" id="cards"></div>
+        </section>
+        <section id="how" class="center">
+          <div class="wrap">
+            <small>HOW IT WORKS</small>
+            <h2>From purchase to replacement</h2>
+            <div class="features">
+              <article>
+                <small>01</small>
+                <h3>Add an appliance</h3>
+                <p>
+                  Save the purchase date, warranty and power rating. Keep the receipt with the appliance.
+                </p>
+              </article>
+              <article>
+                <small>02</small>
+                <h3>Track its history</h3>
+                <p>Record repairs and service visits. Check health scores and see what’s due next.</p>
+              </article>
+              <article>
+                <small>03</small>
+                <h3>Compare your options</h3>
+                <p>
+                  Enter a repair quote and replacement price. Compare future costs over the same number
+                  of years.
+                </p>
+              </article>
+            </div>
+            <a class="btn" href="#register">Get Started <i data-lucide="arrow-right"></i></a>
+          </div>
+        </section>
+        <section id="about" class="wrap center">
+          <small>ABOUT</small>
+          <h2>Keep useful appliances working longer</h2>
+          <p>
+            RepairOrReplace helps households decide when a repair is worth paying for. We compare repair
+            quotes, warranty coverage, service costs and electricity use, then explain how each affects
+            your decision. When it’s time to retire an appliance, you can plan your savings and record an
+            exchange, donation or recycling drop-off.
+          </p>
+        </section>
+        <section id="contact" class="center">
+          <small>CONTACT</small>
+          <h2>Need help with your account?</h2>
+          <p>Sign in to report a technical issue and track its status in your profile.</p>
+          <a class="btn" href="#login">Login to contact support</a>
+        </section>
+      </main>
+    </div>
+    <div id="workspace" hidden></div>
+    <dialog id="modal"></dialog>
+    <div id="toast" role="status" hidden></div>
+    <div id="loading" hidden></div>
+  </body>
+</html>
